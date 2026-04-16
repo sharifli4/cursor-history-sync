@@ -25,7 +25,7 @@ npm install -g cursor-history-sync
 Or clone and link:
 
 ```bash
-git clone https://github.com/yusefnapora/cursor-history-sync.git
+git clone https://github.com/sharifli4/cursor-history-sync.git
 cd cursor-history-sync
 npm install
 npm run build
